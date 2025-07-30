@@ -6,7 +6,8 @@
      feelsLike;
      humidity;
      description;
-     timezone
+     timezone;
+     currentConditon;
 
 
 
@@ -18,6 +19,7 @@
         this.humidity = weather.currentConditions.humidity;
         this.description = weather.description;
         this.timezone = weather.timezone;
+        this.currentConditon = weather.currentConditions.conditions;
     }
 
 
