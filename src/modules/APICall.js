@@ -1,5 +1,6 @@
  
-import forecast, { getReleventData } from "./weather";
+import { display } from "./DOM";
+import forecast from "./weather";
 
  export async function getWeather(location, unit) {
 
@@ -8,8 +9,10 @@ import forecast, { getReleventData } from "./weather";
     const weather = await response.json();
     console.log(weather);
         const current_forecast = new forecast(weather);
-        getReleventData(current_forecast);
-    }catch{
+       console.log(current_forecast);
+       display(current_forecast);
+    }catch(error){
+        console.log("please enter a valid city")
 
     }
 }

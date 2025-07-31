@@ -1,8 +1,26 @@
 *{
 
-    background-color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+
 }
 
 h1{
     color: white;
+}
+
+.container{
+    font-size: 25px;
+    border: 1px solid black;
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+    background-color: lightskyblue;
+
+    gap: 10px;
+    place-items: center;
+}
+
+.address{
+    grid-column: 1 / 3;
+    
 }
