@@ -1,2 +1,2 @@
-# Template
-    template repository for initial project setup.
+# Weather App
+    a basic Weather app to practice working with APIs
